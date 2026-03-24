@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+.scraperwebapi*
+.env
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
